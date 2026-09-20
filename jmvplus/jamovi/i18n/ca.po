@@ -12,6 +12,9 @@ msgid ""
 "Adds the coefficient of variation to Descriptives and the classical F-test "
 "to the Independent Samples T-Test's homogeneity check."
 msgstr ""
+"Afegeix el coeficient de variació a Descriptius i la prova F clàssica "
+"a la comprovació d'homogeneïtat de la prova T per a mostres "
+"independents."
 
 #: package/analyses/descriptives.title
 #: package/analyses/descriptives.menuTitle
@@ -38,3 +41,23 @@ msgstr "jmvplus - Estadístiques addicionals per a Descriptius"
 #: ttestis/options.menuGroup
 msgid "T-Tests"
 msgstr "Proves T"
+
+#: R/descriptives.b.R
+msgid "Coefficient of variation (%)"
+msgstr "Coeficient de variació (%)"
+
+#: R/descriptives.b.R
+msgid "CV (%)"
+msgstr "CV (%)"
+
+#: R/ttestis.b.R
+msgid "Fisher's F-test"
+msgstr "Prova F de Fisher"
+
+#: R/ttestis.b.R
+msgid "Homogeneity of Variances Test"
+msgstr "Prova d'homogeneïtat de variàncies"
+
+#: R/ttestis.b.R
+msgid "Levene's"
+msgstr "Levene"
