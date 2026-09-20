@@ -13,7 +13,12 @@ ttestisClass <- R6::R6Class(
             )
             if (is.null(lang) || lang == "")
                 return(jmvcore::.(text))
-            jmvcore:::createTranslator("jmvplus", lang)$translate(text)
+            # the i18n catalogs ship under the *installed* package name: "jmvplus"
+            # standalone, but "vmExtras" when bundled by jamovi-combo
+            pkg <- environmentName(topenv(environment()))
+            if (! nzchar(pkg) || pkg == "R_GlobalEnv")
+                pkg <- "jmvplus"
+            jmvcore:::createTranslator(pkg, lang)$translate(text)
         },
         .init = function() {
             if (! self$parent$options$eqv)
