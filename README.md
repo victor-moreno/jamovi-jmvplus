@@ -1,9 +1,14 @@
 # jmvplus
 
-A [jamovi](https://www.jamovi.org) module that extends the built-in **Descriptives** and **Independent Samples T-Test** analyses:
+A [jamovi](https://www.jamovi.org) module that extends the built-in **Descriptives**, **Independent Samples T-Test**, **ANOVA** and **One-Way ANOVA** analyses:
 
 - **Descriptives**: adds the coefficient of variation (CV), reported as a percentage when `Std. deviation` is selected.
 - **Independent Samples T-Test**: adds the classical Fisher-Snedecor F-test alongside Levene's test on the same row of the `Homogeneity test` table, when `Homogeneity test` is selected.
+- **ANOVA** and **One-Way ANOVA**: adds Bartlett's test alongside Levene's on the same row of the `Homogeneity test` table, when `Homogeneity test` is selected. In ANOVA the groups are the cells formed by all the factors. Groups with a single observation have no variance, so they are left out and a footnote says how many.
+
+Each addition has an option of its own, on by default. jamovi before version 29 has no way to show the options of an add-on, so there the additions always appear; from jamovi 29 on they are checkboxes below the analysis' own options.
+
+If the *moretests* module is also installed, its table replaces the ANOVA homogeneity table, and Bartlett's test from jmvplus is not shown.
 
 Requires jamovi >= 1.0.8.
 

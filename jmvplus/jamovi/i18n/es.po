@@ -8,13 +8,8 @@ msgstr ""
 "Language: es\n"
 
 #: package.description
-msgid ""
-"Adds the coefficient of variation to Descriptives and the classical F-test "
-"to the Independent Samples T-Test's homogeneity check."
-msgstr ""
-"Añade el coeficiente de variación a Descriptivas y la prueba F clásica "
-"a la comprobación de homogeneidad de la prueba t para muestras "
-"independientes."
+msgid "Adds the coefficient of variation to Descriptives, the classical F-test to the Independent Samples T-Test's homogeneity check, and Bartlett's test to that of ANOVA and One-Way ANOVA."
+msgstr "Añade el coeficiente de variación a Descriptivos, la prueba F clásica a la comprobación de homogeneidad de la prueba T para muestras independientes, y la prueba de Bartlett a la de ANOVA y ANOVA de un factor."
 
 #: package/analyses/descriptives.title
 #: package/analyses/descriptives.menuTitle
@@ -61,3 +56,39 @@ msgstr "Prueba de homogeneidad de varianzas"
 #: R/ttestis.b.R
 msgid "Levene's"
 msgstr "Levene"
+
+#: package/analyses/anova.title
+msgid "ANOVA"
+msgstr "ANOVA"
+
+#: package/analyses/anovaonew.title
+msgid "One-Way ANOVA"
+msgstr "ANOVA de un factor"
+
+#: descriptives/options/cv/title
+msgid "Coefficient of variation (with Std. deviation)"
+msgstr "Coeficiente de variación (con Desviación estándar)"
+
+#: ttestis/options/fisher/title
+msgid "Fisher's F-test (with Homogeneity test)"
+msgstr "Prueba F de Fisher (con Prueba de homogeneidad)"
+
+#: anova/options/bartlett/title
+msgid "Bartlett's test (with Homogeneity test)"
+msgstr "Prueba de Bartlett (con Prueba de homogeneidad)"
+
+#: R/bartlett.R
+msgid "Bartlett's"
+msgstr "Bartlett"
+
+#: R/bartlett.R
+msgid "Bartlett's test needs at least two groups with two or more observations"
+msgstr "La prueba de Bartlett necesita al menos dos grupos con dos o más observaciones"
+
+#: R/bartlett.R
+msgid "Bartlett's test is undefined when a group has zero variance"
+msgstr "La prueba de Bartlett no está definida cuando un grupo tiene varianza cero"
+
+#: R/bartlett.R
+msgid "Groups with a single observation left out of Bartlett's test: {n}"
+msgstr "Grupos con una sola observación excluidos de la prueba de Bartlett: {n}"

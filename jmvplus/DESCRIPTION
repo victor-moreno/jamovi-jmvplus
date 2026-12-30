@@ -1,9 +1,9 @@
 Package: jmvplus
 Type: Package
 Title: Extra Statistics for jamovi Descriptives
-Version: 0.2.0
+Version: 0.3.0
 Authors@R: person("jamovi", "Community", role = c("aut", "cre"), email = "support@jamovi.org")
-Description: Adds the coefficient of variation to jamovi's built-in descriptives analysis and the classical F-test to the Independent Samples T-Test's homogeneity check.
+Description: Adds the coefficient of variation to jamovi's built-in descriptives analysis and the classical F-test to the Independent Samples T-Test's homogeneity check, and Bartlett's test to that of ANOVA and One-Way ANOVA.
 License: GPL-3
 Encoding: UTF-8
 LazyData: true

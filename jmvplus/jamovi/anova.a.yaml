@@ -1,0 +1,17 @@
+---
+name: anova
+title: ANOVA
+menuGroup: ANOVA
+version: '1.0.0'
+jas: '1.2'
+addonFor: 'jmv::anova'
+export: false
+
+# On by default: jamovi before 29 always runs an addon with its defaults (no
+# way to change them), from 29 on this is a checkbox under the host's options.
+options:
+  - name: bartlett
+    title: Bartlett's test (with Homogeneity test)
+    type: Bool
+    default: true
+...

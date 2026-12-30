@@ -1,0 +1,11 @@
+title: One-Way ANOVA
+name: anovaOneW
+jus: '3.0'
+stage: 0
+compilerMode: tame
+children:
+  - type: LayoutBox
+    margin: large
+    children:
+      - type: CheckBox
+        name: bartlett

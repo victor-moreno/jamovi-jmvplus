@@ -21,7 +21,7 @@ descriptivesClass <- R6::R6Class(
             jmvcore:::createTranslator(pkg, lang)$translate(text)
         },
         .init = function() {
-            if (! self$parent$options$sd)
+            if (! self$options$cv || ! self$parent$options$sd)
                 return()
 
             # The built-in results table is dynamic, so append CV after it has
@@ -32,7 +32,7 @@ descriptivesClass <- R6::R6Class(
                 private$.initRows()
         },
         .run = function() {
-            if (! self$parent$options$sd)
+            if (! self$options$cv || ! self$parent$options$sd)
                 return()
 
             if (self$parent$options$desc == "columns")

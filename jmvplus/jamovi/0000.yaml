@@ -1,13 +1,14 @@
 ---
 title: jmvplus - Extra Statistics for Descriptives
 name: jmvplus
-version: 0.2.0
+version: 0.3.0
 jms: '1.0'
 authors:
   - jamovi Community
 description: >-
-  Adds the coefficient of variation to Descriptives and the classical F-test to
-  the Independent Samples T-Test's homogeneity check.
+  Adds the coefficient of variation to Descriptives, the classical F-test to the
+  Independent Samples T-Test's homogeneity check, and Bartlett's test to that of
+  ANOVA and One-Way ANOVA.
 analyses:
   - title: Descriptives
     name: descriptives
@@ -23,6 +24,20 @@ analyses:
     menuTitle: Independent Samples T-Test
     addonFor: jmv::ttestIS
     category: analyses
+  - title: ANOVA
+    name: anova
+    ns: jmvplus
+    category: analyses
+    menuGroup: ANOVA
+    menuTitle: ANOVA
+    addonFor: jmv::anova
+  - title: One-Way ANOVA
+    name: anovaOneW
+    ns: jmvplus
+    category: analyses
+    menuGroup: ANOVA
+    menuTitle: One-Way ANOVA
+    addonFor: jmv::anovaOneW
 usesNative: true
 minApp: 1.0.8
 

@@ -8,5 +8,11 @@ addonFor: 'jmv::descriptives'
 export: false
 weightsSupport: full
 
-options: []
+# On by default: jamovi before 29 always runs an addon with its defaults (no
+# way to change them), from 29 on this is a checkbox under the host's options.
+options:
+  - name: cv
+    title: Coefficient of variation (with Std. deviation)
+    type: Bool
+    default: true
 ...

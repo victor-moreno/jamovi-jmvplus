@@ -27,3 +27,15 @@ noSd$addAddon(jmvplus::descriptivesClass$new(
 noSd$run()
 stopifnot(! "cv" %in% names(noSd$results$descriptivesT$asDF))
 cat(sprintf("   CV smoke test passed: %.0f%%\n", cv))
+
+# Bartlett's test on ANOVA: a cell with one observation is left out, not fatal
+data <- data.frame(y = c(1, 3, 2, 5, 9, 4, 7), a = factor(c("p", "p", "p", "q", "q", "q", "r")))
+analysis <- jmv:::anovaClass$new(
+    options = jmv:::anovaOptions$new(dep = "y", factors = "a", homo = TRUE),
+    data = data
+)
+analysis$addAddon(jmvplus::anovaClass$new(options = jmvplus::anovaOptions$new()))
+analysis$run()
+expected <- bartlett.test(y ~ a, droplevels(data[1:6, ]))
+stopifnot(isTRUE(all.equal(analysis$results$assump$homo$asDF$bartlettP, expected$p.value)))
+cat("   Bartlett smoke test passed\n")

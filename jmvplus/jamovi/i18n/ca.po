@@ -8,13 +8,8 @@ msgstr ""
 "Language: ca\n"
 
 #: package.description
-msgid ""
-"Adds the coefficient of variation to Descriptives and the classical F-test "
-"to the Independent Samples T-Test's homogeneity check."
-msgstr ""
-"Afegeix el coeficient de variació a Descriptius i la prova F clàssica "
-"a la comprovació d'homogeneïtat de la prova T per a mostres "
-"independents."
+msgid "Adds the coefficient of variation to Descriptives, the classical F-test to the Independent Samples T-Test's homogeneity check, and Bartlett's test to that of ANOVA and One-Way ANOVA."
+msgstr "Afegeix el coeficient de variació a Descriptius, la prova F clàssica a la comprovació d'homogeneïtat de la prova T per a mostres independents, i la prova de Bartlett a la d'ANOVA i ANOVA d'un factor."
 
 #: package/analyses/descriptives.title
 #: package/analyses/descriptives.menuTitle
@@ -61,3 +56,39 @@ msgstr "Prova d'homogeneïtat de variàncies"
 #: R/ttestis.b.R
 msgid "Levene's"
 msgstr "Levene"
+
+#: package/analyses/anova.title
+msgid "ANOVA"
+msgstr "ANOVA"
+
+#: package/analyses/anovaonew.title
+msgid "One-Way ANOVA"
+msgstr "ANOVA d'un factor"
+
+#: descriptives/options/cv/title
+msgid "Coefficient of variation (with Std. deviation)"
+msgstr "Coeficient de variació (amb Desviació estàndard)"
+
+#: ttestis/options/fisher/title
+msgid "Fisher's F-test (with Homogeneity test)"
+msgstr "Prova F de Fisher (amb Prova d'homogeneïtat)"
+
+#: anova/options/bartlett/title
+msgid "Bartlett's test (with Homogeneity test)"
+msgstr "Prova de Bartlett (amb Prova d'homogeneïtat)"
+
+#: R/bartlett.R
+msgid "Bartlett's"
+msgstr "Bartlett"
+
+#: R/bartlett.R
+msgid "Bartlett's test needs at least two groups with two or more observations"
+msgstr "La prova de Bartlett necessita almenys dos grups amb dues o més observacions"
+
+#: R/bartlett.R
+msgid "Bartlett's test is undefined when a group has zero variance"
+msgstr "La prova de Bartlett no està definida quan un grup té variància zero"
+
+#: R/bartlett.R
+msgid "Groups with a single observation left out of Bartlett's test: {n}"
+msgstr "Grups amb una sola observació exclosos de la prova de Bartlett: {n}"

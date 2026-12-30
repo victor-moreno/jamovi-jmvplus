@@ -5,7 +5,8 @@ ttestisOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "ttestisOptions",
     inherit = jmvcore::Options,
     public = list(
-        initialize = function( ...) {
+        initialize = function(
+            fisher = TRUE, ...) {
 
             super$initialize(
                 package="jmvplus",
@@ -13,10 +14,17 @@ ttestisOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 requiresData=FALSE,
                 ...)
 
+            private$..fisher <- jmvcore::OptionBool$new(
+                "fisher",
+                fisher,
+                default=TRUE)
 
+            self$.addOption(private$..fisher)
         }),
-    active = list(),
-    private = list()
+    active = list(
+        fisher = function() private$..fisher$value),
+    private = list(
+        ..fisher = NA)
 )
 
 ttestisResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(

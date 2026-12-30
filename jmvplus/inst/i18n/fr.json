@@ -1,4 +1,5 @@
 {
+    "code": "fr",
     "domain": "messages",
     "locale_data": {
         "messages": {
@@ -7,8 +8,8 @@
                 "lang": "fr",
                 "plural_forms": "nplurals=2; plural=(n!=1);"
             },
-            "Adds the coefficient of variation to Descriptives and the classical F-test to the Independent Samples T-Test's homogeneity check.": [
-                ""
+            "Adds the coefficient of variation to Descriptives, the classical F-test to the Independent Samples T-Test's homogeneity check, and Bartlett's test to that of ANOVA and One-Way ANOVA.": [
+                "Ajoute le coefficient de variation aux Statistiques descriptives, le test F classique à la vérification d'homogénéité du test t pour échantillons indépendants, et le test de Bartlett à celle de l'ANOVA et de l'ANOVA à un facteur."
             ],
             "Descriptives": [
                 "Statistiques descriptives"
@@ -24,6 +25,48 @@
             ],
             "T-Tests": [
                 "Tests T"
+            ],
+            "Coefficient of variation (%)": [
+                "Coefficient de variation (%)"
+            ],
+            "CV (%)": [
+                "CV (%)"
+            ],
+            "Fisher's F-test": [
+                "Test F de Fisher"
+            ],
+            "Homogeneity of Variances Test": [
+                "Test d'homogénéité des variances"
+            ],
+            "Levene's": [
+                "Levene"
+            ],
+            "ANOVA": [
+                "ANOVA"
+            ],
+            "One-Way ANOVA": [
+                "ANOVA à un facteur"
+            ],
+            "Coefficient of variation (with Std. deviation)": [
+                "Coefficient de variation (avec Écart-type)"
+            ],
+            "Fisher's F-test (with Homogeneity test)": [
+                "Test F de Fisher (avec Test d'homogénéité)"
+            ],
+            "Bartlett's test (with Homogeneity test)": [
+                "Test de Bartlett (avec Test d'homogénéité)"
+            ],
+            "Bartlett's": [
+                "Bartlett"
+            ],
+            "Bartlett's test needs at least two groups with two or more observations": [
+                "Le test de Bartlett nécessite au moins deux groupes d'au moins deux observations"
+            ],
+            "Bartlett's test is undefined when a group has zero variance": [
+                "Le test de Bartlett n'est pas défini lorsqu'un groupe a une variance nulle"
+            ],
+            "Groups with a single observation left out of Bartlett's test: {n}": [
+                "Groupes à une seule observation exclus du test de Bartlett : {n}"
             ]
         }
     }

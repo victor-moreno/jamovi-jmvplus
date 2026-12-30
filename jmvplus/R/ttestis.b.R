@@ -21,7 +21,7 @@ ttestisClass <- R6::R6Class(
             jmvcore:::createTranslator(pkg, lang)$translate(text)
         },
         .init = function() {
-            if (! self$parent$options$eqv)
+            if (! self$options$fisher || ! self$parent$options$eqv)
                 return()
 
             table <- self$parent$results$assum$eqv
@@ -53,7 +53,7 @@ ttestisClass <- R6::R6Class(
             table$addColumn(name = "fisherP", title = "p", superTitle = fisherTitle, type = "number", format = "zto,pvalue")
         },
         .run = function() {
-            if (! self$parent$options$eqv)
+            if (! self$options$fisher || ! self$parent$options$eqv)
                 return()
 
             vars <- self$parent$options$vars

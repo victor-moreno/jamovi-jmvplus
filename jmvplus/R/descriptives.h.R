@@ -5,7 +5,8 @@ descriptivesOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Clas
     "descriptivesOptions",
     inherit = jmvcore::Options,
     public = list(
-        initialize = function( ...) {
+        initialize = function(
+            cv = TRUE, ...) {
 
             super$initialize(
                 package="jmvplus",
@@ -13,10 +14,17 @@ descriptivesOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Clas
                 requiresData=FALSE,
                 ...)
 
+            private$..cv <- jmvcore::OptionBool$new(
+                "cv",
+                cv,
+                default=TRUE)
 
+            self$.addOption(private$..cv)
         }),
-    active = list(),
-    private = list()
+    active = list(
+        cv = function() private$..cv$value),
+    private = list(
+        ..cv = NA)
 )
 
 descriptivesResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
